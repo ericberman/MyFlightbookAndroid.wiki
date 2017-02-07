@@ -14,3 +14,4 @@ Changes in place since 61:
  - Better permission handling for GPS, camera/images
  - Faster GPS initialization
  - Fixed crash reporting
+ - Eliminated deprecated gallery, using iOS-like expand/collapse table rows.
