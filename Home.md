@@ -15,3 +15,5 @@ Changes in place since 61:
  - Faster GPS initialization
  - Fixed crash reporting
  - Eliminated deprecated gallery, using iOS-like expand/collapse table rows.
+ - Show a "no image" icon when an aircraft or flight doesn't have an image.
+ - Hide the images section for an aircraft/flight when no images.
