@@ -2,6 +2,7 @@ Welcome to the MyFlightbookAndroid wiki!
 
 Changes in place since 61:
  - Clickable typenames in totals
+ - Edit properties in new flight.  Press-and-hold to match iOS functionality
  - Upgraded ksoap
  - Auto-filled night respects round-to-tenth
  - pulled annotations.jar directly into project
