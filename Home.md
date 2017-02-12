@@ -19,3 +19,4 @@ Changes in place since 61:
 *  Show a "no image" icon when an aircraft or flight doesn't have an image.
 *  Hide the images section for an aircraft/flight when no images.
 *  Fixed landscape mode to work on phones (not just tablets)
+*  Press-and-hold on totals field to display a "time calculator", which lets you put start/stop times for multiple segments and add them up to put into the Total Time field.
