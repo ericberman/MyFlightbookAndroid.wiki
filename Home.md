@@ -1,5 +1,8 @@
 Welcome to the MyFlightbookAndroid wiki!
 
+Changes since 63:
+ * Turn off images in display of flights.
+
 Changes in place since 61:
 *  Clickable typenames in totals
 *  Edit properties in new flight.  Press-and-hold to match iOS functionality
