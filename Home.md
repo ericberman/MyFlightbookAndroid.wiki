@@ -1,5 +1,8 @@
 Welcome to the MyFlightbookAndroid wiki!
 
+Pending release:
+ * Search for flights with images
+
 Changes since 63:
  * Option to turn off images in display of flights.
  * Truncate datetime values to whole minutes - makes the math cleaner.  (I.e., instead of 8:35:55 to 8:36:10, which would display as 8:35-8:36 but also as 0 minutes, since it's only 15 seconds, will instead show as 1 minute)
