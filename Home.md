@@ -3,9 +3,10 @@ Welcome to the MyFlightbookAndroid wiki!
 Changes since 64:
  * Search for flights with images
  * View signatures for signed flights
- * Numerous bug fixes
  * Record in high resolution to better facilitate use with CloudAhoy
  * Send telemetry as GPX
+ * Updated airport database
+ * Numerous bug fixes
 
 Changes since 63:
  * Option to turn off images in display of flights.
