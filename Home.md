@@ -1,5 +1,8 @@
 Welcome to the MyFlightbookAndroid wiki!
 
+Changes since 65:
+ * Fix web hosting so that you can upload endorsements.
+
 Changes since 64:
  * Search for flights with images
  * View signatures for signed flights
