@@ -1,5 +1,10 @@
 Welcome to the MyFlightbookAndroid wiki!
 
+New functionality waiting for release:
+ * Import and initialize a flight from KML or GPX
+ * In-line editing of properties
+ * More bug-fixes and code cleanup
+
 Changes since 65:
  * Fix web hosting so that you can upload endorsements.
 
