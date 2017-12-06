@@ -4,6 +4,7 @@ New functionality waiting for release:
  * Import and initialize a flight from KML or GPX
  * In-line editing of properties
  * Search for properties, visited airports, and models of aircraft.
+ * Repeat, Repeat & Reverse flights.
  * More bug-fixes and code cleanup
 
 Changes since 65:
