@@ -5,6 +5,7 @@ New functionality waiting for release:
  * In-line editing of properties
  * Search for properties, visited airports, and models of aircraft.
  * Repeat, Repeat & Reverse flights.
+ * Outbox model for flights while off-line (will try to resend automatically next time you view Recents)
  * More bug-fixes and code cleanup
 
 Changes since 65:
