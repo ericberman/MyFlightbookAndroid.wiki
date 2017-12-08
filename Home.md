@@ -6,6 +6,7 @@ New functionality waiting for release:
  * Search for properties, visited airports, and models of aircraft.
  * Repeat, Repeat & Reverse flights.
  * Outbox model for flights while off-line (will try to resend automatically next time you view Recents)
+ * Cleanup of Search Criteria layout.
  * More bug-fixes and code cleanup
 
 Changes since 65:
