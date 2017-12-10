@@ -8,6 +8,7 @@ New functionality waiting for release:
  * Outbox model for flights while off-line (will try to resend automatically next time you view Recents)
  * Cleanup of Search Criteria layout.
  * Search criteria is no longer shared between totals and recents.
+ * Closest airport biases towards ICAO (i.e., longer code).  E.g., KSFO instead of SFO
  * More bug-fixes and code cleanup
 
 Changes since 65:
