@@ -9,6 +9,7 @@ New functionality waiting for release:
  * Cleanup of Search Criteria layout.
  * Search criteria is no longer shared between totals and recents.
  * Closest airport biases towards ICAO (i.e., longer code).  E.g., KSFO instead of SFO
+ * Better sorting of properties.
  * More bug-fixes and code cleanup
 
 Changes since 65:
