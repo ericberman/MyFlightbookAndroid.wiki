@@ -1,6 +1,6 @@
 Welcome to the MyFlightbookAndroid wiki!
 
-New functionality waiting for release:
+New functionality in 68:
  * Import and initialize a flight from KML or GPX
  * In-line editing of properties
  * Search for properties, visited airports, and models of aircraft.
