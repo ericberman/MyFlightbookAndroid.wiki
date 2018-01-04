@@ -1,5 +1,10 @@
 Welcome to the MyFlightbookAndroid wiki!
 
+New in 69 (3.1.1):
+ * Fixed some issues with inline editing of properties
+ * Auto-expand properties, models, and visited airports when 5 or fewer sections have hits to the search criteria.
+ * Fixed a few bugs
+
 New functionality in 68:
  * Import and initialize a flight from KML or GPX
  * In-line editing of properties
