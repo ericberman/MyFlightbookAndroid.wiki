@@ -1,4 +1,6 @@
 Welcome to the MyFlightbookAndroid wiki!
+New:
+ * Search form limits to active aircraft by default.
 
 New in 69 (3.1.1):
  * Fixed some issues with inline editing of properties
