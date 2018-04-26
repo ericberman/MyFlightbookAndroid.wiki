@@ -1,6 +1,15 @@
 Welcome to the MyFlightbookAndroid wiki!
-New:
+New in 70 (3.2, due in early May):
+ * Click on currency status for most non-regulatory currency to view details
+ * Support Total Time in search
+ * Added two new AutoTotal options: block time and flight-start-to-engine-end (some military use this)
+ * Support alternative definitions for night time and night landings
+ * Show more information in Recent Flights
  * Search form limits to active aircraft by default.
+ * Support for named queries
+ * Press-and-hold on Hobbs Start to pre-fill with best-guess ending hobbs
+ * Add Request Signatures to training
+ * Numerous bug fixes, database updates
 
 New in 69 (3.1.1):
  * Fixed some issues with inline editing of properties
